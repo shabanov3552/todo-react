@@ -1,1 +1,1 @@
-{tasks:[],$schema:'./node_modules/json-server/schema.json'}
+{tasks:[{title:'qwe',isDone:false,id:'FV2XfYW5O0M'},{title:'asd',isDone:false,id:'P9okNj55EFo'},{title:'Example',isDone:false,id:'123'},{title:'Привет',isDone:false,id:'kqxQzfs2n0Q'}],$schema:'./node_modules/json-server/schema.json'}
